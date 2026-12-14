@@ -123,6 +123,40 @@ const PROJECTS = [
     ],
     links: [{ label: "Project at MVRDV", url: "https://www.mvrdv.com/projects/1101/holt-town" }],
   },
+
+  /* ------------------------------------------------------ Spatial Forces */
+  {
+    slug: "enlighten-dubai",
+    code: "ENL25",
+    title: "Enlighten Dubai",
+    subtitle: "Interactive light installations",
+    category: "practice",
+    office: "Spatial Forces",
+    location: "Zabeel Park, Dubai, UAE",
+    year: "2025",
+    type: "Public art · urban lighting",
+    client: "Dubai Culture & Arts Authority",
+    tools: "Rhino, Grasshopper",
+    cover: "assets/img/enlighten-1.jpg",
+    summary:
+      "Two interactive light installations commissioned by Dubai Culture & Arts Authority for Zabeel Park, facing the Dubai Frame: a 43 m field of around 4,000 individually addressable light points responding to presence and environmental data, and three oxidised-steel frames that isolate existing trees and translate their biological signals into light.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "I produced the material communicating design intent — diagrams, 3D modelling and visual narrative — including the assembly drawings used by engineers on site, supported by parametric scripts for modelling and design exploration.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/enlighten-1.jpg", cap: "The field and the Dubai Frame", credit: "© Spatial Forces" },
+      { src: "assets/img/enlighten-2.jpg", cap: "Field", credit: "© Spatial Forces", half: true },
+      { src: "assets/img/enlighten-3.jpg", cap: "Frame", credit: "© Spatial Forces", half: true },
+      { src: "assets/img/enlighten-4.jpg", cap: "Visitors in the field", credit: "© Spatial Forces" },
+      { src: "assets/img/enlighten-5.jpg", cap: "Frames framing the trees", credit: "© Spatial Forces" },
+    ],
+    links: [{ label: "Project at Spatial Forces", url: "https://www.spatial-forces.com/work/enlighten-dubai" }],
+  },
 ];
 
 const CV = {
