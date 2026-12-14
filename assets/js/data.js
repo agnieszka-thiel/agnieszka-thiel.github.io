@@ -157,6 +157,66 @@ const PROJECTS = [
     ],
     links: [{ label: "Project at Spatial Forces", url: "https://www.spatial-forces.com/work/enlighten-dubai" }],
   },
+
+  /* ----------------------------------------- MVRDV, unpublished studies */
+  {
+    slug: "vessel",
+    code: "VSL25",
+    title: "Vessel",
+    subtitle: "Façade composition and component standardisation",
+    category: "practice",
+    office: "MVRDV",
+    location: "Western Europe",
+    year: "2025",
+    type: "Infrastructure facility · 358,530 m²",
+    tools: "Rhino, Grasshopper, Revit, Rhino.Inside.Revit, Enscape",
+    cover: "assets/img/vessel-1-blur.jpg",
+    confidential: true,
+    blurred: true,
+    summary:
+      "A utility facility on the edge of a major city, balancing operational performance and architectural identity.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "My main work was the composition of highly complex geometry on the façade. I wrote workflows placing modular components along its curved surfaces, then standardised them with k-means clustering — testing from 100 down to 5 component types — to simplify fabrication and reduce waste. I also shaped how the elements flow across the façade as a whole, balancing performance with a cohesive composition.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/vessel-1-blur.jpg", cap: "Facility — confidential", credit: "© MVRDV" },
+      { src: "assets/img/vessel-standardisation-blur.jpg", cap: "Component placement and clustering — confidential", credit: "© MVRDV" },
+    ],
+  },
+  {
+    slug: "morph",
+    code: "MRP25",
+    title: "Morph",
+    subtitle: "Function-driven façade generation",
+    category: "practice",
+    office: "MVRDV",
+    location: "East Asia",
+    year: "2025",
+    type: "Urban masterplan · 400 ha",
+    tools: "Rhino, Grasshopper",
+    cover: "assets/img/morph-1-blur.jpg",
+    confidential: true,
+    blurred: true,
+    summary:
+      "A mixed-use masterplan across more than 400 hectares, seeking distinct yet coherent architecture at urban scale.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "In a time-critical design sprint I developed workflows that shaped building façades from programme and typology, across five building categories and a set of landmark structures — allowing the team to prototype façades rapidly and iterate at the scale of the district.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/morph-1-blur.jpg", cap: "Masterplan — confidential", credit: "© MVRDV" },
+      { src: "assets/img/morph-2-blur.jpg", cap: "Public spaces — confidential", credit: "© MVRDV" },
+    ],
+  },
   {
     slug: "woma",
     code: "WMA25",
@@ -189,6 +249,36 @@ const PROJECTS = [
       { src: "assets/img/woma-d1.jpg", cap: "Urban ambitions", credit: "© MVRDV", pad: true },
     ],
     links: [{ label: "Project at MVRDV", url: "https://www.mvrdv.com/projects/1280/woma" }],
+  },
+
+  {
+    slug: "flow",
+    code: "FLW24",
+    title: "Flow",
+    subtitle: "Mobility-led urban study and interface",
+    category: "practice",
+    office: "MVRDV",
+    location: "Undisclosed",
+    year: "2024",
+    type: "Urban research",
+    tools: "Rhino, Grasshopper, Adobe Illustrator, InDesign",
+    cover: "assets/img/flow-1-blur.jpg",
+    confidential: true,
+    blurred: true,
+    summary:
+      "A study placing mobility at the centre of future city-making, combining research with speculative design.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "I automated the building massing on the site and designed the interface that presented the multidisciplinary research as a single narrative, with each part of the scenario as a connected chapter.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/flow-1-blur.jpg", cap: "Scenario — confidential", credit: "© MVRDV" },
+      { src: "assets/img/flow-2-blur.jpg", cap: "Interface — confidential", credit: "© MVRDV" },
+    ],
   },
 ];
 
