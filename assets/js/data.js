@@ -341,6 +341,48 @@ const PROJECTS = [
       { src: "assets/img/resilience-2.jpg", cap: "Risk mapped onto urban form", credit: "© MVRDV" },
     ],
   },
+  {
+    slug: "data-science",
+    code: "DSC25",
+    title: "Data Science & Machine Learning",
+    subtitle: "Selected projects, Turing College",
+    category: "research",
+    office: "Turing College",
+    orgLabel: "School",
+    location: "Remote",
+    year: "2025",
+    type: "Data analysis · machine learning · deep learning",
+    tools: "Python, pandas, scikit-learn, deep learning, SQL",
+    cover: "assets/img/ds-abstract.jpg",
+    summary:
+      "A Data Science & AI programme completed alongside full-time work in practice. The skills behind it — statistical analysis, machine learning and deployable models — are the same ones I now apply to spatial and environmental questions in architecture, as in the Resilience research.",
+    sections: [
+      {
+        h: "Selected projects",
+        p: [
+          "Mushroom classification — a deep learning model using transfer learning and computer vision for reliable identification on handheld devices.",
+          "Retail bank risk evaluation — a machine learning model predicting loan default, deployed as an API for real-time decision support.",
+          "Stroke risk prediction — a model using demographic, health and lifestyle data, served as an API.",
+          "South Korea's early COVID-19 response — time-series analysis of cases, regional hotspots, public behaviour and government interventions.",
+          "Mental health in tech — exploratory analysis of OSMI survey data, 2014–2019.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/ds-predictions.jpg", cap: "Mushroom classification — model predictions on unseen images, including misclassifications" },
+      { src: "assets/img/ds-models.jpg", cap: "Mushroom classification — F1 score per genus across six training set-ups and the final model" },
+      { src: "assets/img/ds-confusion.jpg", cap: "Confusion matrix across nine genera", half: true },
+      
+      { src: "assets/img/ds-bank.jpg", cap: "Bank risk model — training metrics", half: true },
+      { src: "assets/img/ds-stroke.jpg", cap: "Stroke risk — cross-validation results" },
+    ],
+    links: [
+      { label: "mushroom-classifier", url: "https://github.com/AgInsideOut/mushroom-classifier" },
+      { label: "retail-banks-risk-evaluation", url: "https://github.com/AgInsideOut/retail-banks-risk-evaluation" },
+      { label: "stroke-risk-prediction-api", url: "https://github.com/AgInsideOut/stroke-risk-prediction-api" },
+      { label: "KCDC-Covid-19-Data-Analysis", url: "https://github.com/AgInsideOut/KCDC-Covid-19-Data-Analysis" },
+    ],
+  },
 ];
 
 const CV = {
