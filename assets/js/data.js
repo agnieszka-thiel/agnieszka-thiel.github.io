@@ -383,6 +383,39 @@ const PROJECTS = [
       { label: "KCDC-Covid-19-Data-Analysis", url: "https://github.com/AgInsideOut/KCDC-Covid-19-Data-Analysis" },
     ],
   },
+  {
+    slug: "meerbusch-school",
+    code: "LMN23",
+    title: "Primary School, Böhler Campus",
+    subtitle: "Competition entry",
+    category: "practice",
+    office: "Atelier Starzak Strebicki",
+    location: "Meerbusch, Germany",
+    year: "2023",
+    type: "Primary school · 7,900 m² · closed competition",
+    client: "Stadt Meerbusch",
+    tools: "Rhino, Grasshopper, SketchUp, Vectorworks",
+    cover: "assets/img/school-1.jpg",
+    summary:
+      "A terraced school forming a green gateway to its neighbourhood, with flexible interiors for different ways of learning.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "I built the physical mock-ups for the early massing phase and contributed throughout with axonometric schemes, façade studies and the final 3D model for printing.",
+        ],
+      },
+    ],
+    links: [{ label: "Project at Atelier Starzak Strebicki", url: "https://www.starzakstrebicki.eu/en/project/primary-school-in-bohlerleben/" }],
+    images: [
+      { src: "assets/img/school-1.jpg", cap: "Entrance", credit: "Visualisation: Mio Visualizations" },
+      { src: "assets/img/school-aerial.jpg", cap: "Aerial view", credit: "Visualisation: Mio Visualizations" },
+      { src: "assets/img/school-axo-red.jpg", cap: "Axonometric schemes", credit: "© Atelier Starzak Strebicki", pad: true },
+      { src: "assets/img/school-axo-programme.jpg", cap: "Programme and terraces", credit: "© Atelier Starzak Strebicki", half: true, pad: true },
+      { src: "assets/img/school-facade.jpg", cap: "Façade study", credit: "© Atelier Starzak Strebicki", half: true, pad: true },
+      { src: "assets/img/school-siteplan.jpg", cap: "Site plan", credit: "© Atelier Starzak Strebicki" },
+    ],
+  },
 ];
 
 const CV = {
