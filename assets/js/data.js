@@ -157,6 +157,39 @@ const PROJECTS = [
     ],
     links: [{ label: "Project at Spatial Forces", url: "https://www.spatial-forces.com/work/enlighten-dubai" }],
   },
+  {
+    slug: "woma",
+    code: "WMA25",
+    title: "WOMA",
+    subtitle: "Massing studies and parametric façade",
+    category: "practice",
+    office: "MVRDV",
+    location: "Miami, USA",
+    year: "2025",
+    type: "Mixed use · 22,188 m²",
+    client: "Uribe Schwarzkopf",
+    team: "With Kobi Karp Architecture & Interior Design",
+    tools: "Rhino, Grasshopper, Adobe Illustrator",
+    cover: "assets/img/woma-1.jpg",
+    summary:
+      "A mixed-use building in Wynwood Norte, Miami, with 163 homes alongside offices, retail and studios for the neighbourhood's fashion and art community. Colourful, textile-inspired façades wrap a porous stack of small blocks.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "I contributed to the initial massing studies on how public, semi-public and private domains could interlock, then scripted the ground-floor façade of the main massing, allowing the team to explore options quickly during a successful competition phase.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/woma-3.jpg", cap: "Courtyard", credit: "© MVRDV", half: true },
+      { src: "assets/img/woma-d3.jpg", cap: "Programme stack", credit: "© MVRDV", half: true, pad: true },
+      { src: "assets/img/woma-4.jpg", cap: "Aerial view", credit: "© MVRDV" },
+      { src: "assets/img/woma-2.jpg", cap: "Street view at dusk", credit: "© MVRDV" },
+      { src: "assets/img/woma-d1.jpg", cap: "Urban ambitions", credit: "© MVRDV", pad: true },
+    ],
+    links: [{ label: "Project at MVRDV", url: "https://www.mvrdv.com/projects/1280/woma" }],
+  },
 ];
 
 const CV = {
