@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Agnieszka Thiel — computational designer working between architecture, environmental performance and code.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23262626%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-family=%22Helvetica,Arial%22 font-weight=%22700%22 font-size=%2215%22 fill=%22%23eeede9%22 text-anchor=%22middle%22%3EAT%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Agnieszka Thiel — Computational Designer</title>
+  <meta name="claude:search" content="A minimal architecture portfolio website for a computational designer: full-screen project slideshow, a filterable grid of projects, a project index table, an about section and a CV page. Light warm grey with bold uppercase Helvetica and small monospace labels, in the manner of a Swiss-style studio site.">
+</head>
+<body data-page="home" class="over-hero">
+  <header class="site-head" id="head"></header>
+
+  <section class="hero" id="hero"></section>
+
+  <section class="intro wrap" id="intro" style="padding-top:clamp(72px,10vw,150px)">
+    <div class="grid12">
+      <p id="intro-text" class="rv"></p>
+      <div class="side mono grey rv">London<br>Architecture · Environment · Code</div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="work">
+    <div class="section-head">
+      <h2 class="mono">01 — Work</h2>
+      <div class="filters mono">
+        <button class="on" data-f="all">All</button>
+        <button data-f="practice">Practice</button>
+        <button data-f="research">Research</button>
+        <button data-f="academic">Academic</button>
+      </div>
+    </div>
+    <div class="rule"></div>
+    <div class="work" id="work-grid" style="margin-top:clamp(28px,3.5vw,48px)"></div>
+  </section>
+
+  <section class="section wrap" id="index">
+    <div class="section-head"><h2 class="mono">02 — Index</h2><span class="mono grey">2017 — 2026</span></div>
+    <div class="rule"></div>
+    <table class="idx" style="margin-top:clamp(20px,2.5vw,32px)">
+      <thead><tr class="mono"><th>Code</th><th>Project</th><th class="hide-s">Scope</th><th class="hide-s">Office / School</th><th class="hide-s">Location</th><th>Year</th></tr></thead>
+      <tbody id="index-body"></tbody>
+    </table>
+  </section>
+
+  <section class="section wrap about" id="about">
+    <div class="section-head"><h2 class="mono">03 — About</h2></div>
+    <div class="rule"></div>
+    <div class="grid12" style="margin-top:clamp(28px,3.5vw,48px)">
+      <div class="lead rv">
+        <p>I am a computational designer working between architecture and software. Trained in architecture, I have worked in Poland, Türkiye, the Netherlands, Spain and the United Kingdom, writing the tools, analysis and research that teams use to make decisions about geometry, cities and environmental performance.</p>
+        <p class="grey">In London I develop environmental simulation tools for architectural and urban projects. Before that, at MVRDV and MVRDV NEXT, I worked across competitions, live projects and in-house research: environmental and view analysis that informed massing and façades, rule-based façade design, urban analysis toolkits and digital strategy, and research into how urban form relates to resilience.</p>
+        <p class="grey">Alongside practice I completed a programme in data science and AI, and I am most interested in where technology and social context meet in the built environment.</p>
+      </div>
+      <div class="facts rv" id="facts"></div>
+    </div>
+  </section>
+
+  <footer class="site-foot" id="foot"></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
