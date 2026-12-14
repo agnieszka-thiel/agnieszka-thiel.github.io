@@ -310,6 +310,37 @@ const PROJECTS = [
     ],
     images: [],
   },
+  {
+    slug: "resilience",
+    code: "RSL25",
+    title: "Resilience",
+    subtitle: "Measuring urban resilience through form",
+    category: "research",
+    office: "MVRDV",
+    location: "Bangkok, Thailand",
+    year: "2025",
+    type: "In-house research · 16 km² study area",
+    tools: "Rhino, Grasshopper, k-means clustering, GIS data",
+    cover: "assets/img/resilience-cover.jpg",
+    summary:
+      "An MVRDV NEXT research initiative developing internal tools to measure and improve urban resilience in design practice. Grounded in the City Resilience Framework by Arup and the Rockefeller Foundation, it adapts the established categories to the practice, prioritising the environmental factors most directly shaped by architecture and urban design.",
+    sections: [
+      {
+        h: "Method",
+        p: [
+          "Focusing on the environment category — flood risk, heat stress, biodiversity and access to green space — spatial analyses were combined into compound risk indices across a 16 km² area of Bangkok. The layers included solar irradiation, the cooling effect of greenery, ground albedo, riverine flooding, habitat fragmentation and green access.",
+          "K-means clustering then identified seven urban typologies: mid-rise grid, central high-rise, organic low-rise, waterfront, green spaces, mobility corridors and high-rise. Overlaying the risk indices on these clusters showed how urban form relates to resilience challenges, pointing to priority areas for intervention and forming the basis of a resilience toolkit for future projects.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/resilience-framework.jpg", cap: "MVRDV resilience framework", credit: "© MVRDV", half: true, pad: true },
+      { src: "assets/img/resilience-indices.jpg", cap: "Risk indices — heat, flood, biodiversity, green access", credit: "© MVRDV", half: true, pad: true },
+      { src: "assets/img/resilience-typologies.jpg", cap: "Seven urban typologies from k-means clustering", credit: "© MVRDV", pad: true },
+      { src: "assets/img/resilience-compound.jpg", cap: "Compound risk overlay", credit: "© MVRDV" },
+      { src: "assets/img/resilience-2.jpg", cap: "Risk mapped onto urban form", credit: "© MVRDV" },
+    ],
+  },
 ];
 
 const CV = {
