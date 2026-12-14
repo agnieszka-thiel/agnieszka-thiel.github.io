@@ -22,6 +22,107 @@ const PERSON = {
 
 
 const PROJECTS = [
+  {
+    slug: "inaura",
+    code: "INR25",
+    title: "Inaura",
+    subtitle: "View and sun analysis for a 210 m tower",
+    category: "practice",
+    office: "MVRDV",
+    location: "Dubai, UAE",
+    year: "2025",
+    type: "Hotel and residential tower · 33,533 m²",
+    client: "Arada Developments",
+    tools: "Rhino, Grasshopper, Adobe Illustrator, InDesign",
+    cover: "assets/img/inaura-1.jpg",
+    summary:
+      "A luxury hotel and residential tower in Downtown Dubai, visible from — and looking towards — the Burj Khalifa and the Dubai Fountain. The design's ambition was to frame long-distance views while keeping a pure, recognisable form.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "I produced the sun exposure and view quality study for the tower massing, used by the design team to develop and compare options.",
+          "A custom view-analysis workflow mapped and scored every unit's outlook against prioritised targets in the city, together with the sun vectors acting on each façade. Because the minimalist concept fixed the floor plate and core — no rotation or shifting was possible — the analysis tested façade segmentation instead, and supported the final moves of rounded corners and a lifted upper volume framing the key views.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/inaura-1.jpg", cap: "Sky lounge, with views towards the Burj Khalifa", credit: "© MVRDV" },
+      { src: "assets/img/inaura-view-study-blur.jpg", cap: "View targets and sun vectors study — confidential", credit: "© MVRDV" },
+      { src: "assets/img/inaura-tower.jpg", cap: "Tower massing", credit: "© MVRDV", narrow: true },
+    ],
+    links: [{ label: "Project at MVRDV", url: "https://www.mvrdv.com/projects/1213/inaura" }],
+  },
+  {
+    slug: "tour-taxis-towers",
+    code: "TTT25",
+    title: "Tour & Taxis Towers",
+    subtitle: "Façade panel distribution logic",
+    category: "practice",
+    office: "MVRDV",
+    location: "Brussels, Belgium",
+    year: "2025",
+    type: "Mixed-use towers · 58,000 m²",
+    client: "Nextensa",
+    tools: "Rhino, Grasshopper",
+    cover: "assets/img/taxis-cover.jpg",
+    heroImg: "assets/img/taxis-atrium.jpg",
+    summary:
+      "Two towers on a shared plinth within the Lake Side masterplan, designed for low embodied carbon and targeting BREEAM Outstanding, WELL Platinum and DGNB Gold.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "I developed the distribution logic for the façade panel types. Working from a predefined palette, a script controlled both the placement and the ratio of coloured panels across roughly 200 panels, guided by a concept of directional movement up the towers.",
+          "The workflow ran in four steps — pattern formation, jitter, projection onto the façade and option testing — so the design team could generate and compare layouts quickly while keeping precise control over the rhythm and balance of the elevations.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/taxis-1.jpg", cap: "Tour & Taxis Towers", credit: "© Reverso Studio", narrow: true },
+      { src: "assets/img/taxis-panel-logic.jpg", cap: "Pattern formation · jitter · projection · testing options", credit: "© MVRDV", pad: true },
+      { src: "assets/img/taxis-infill.jpg", cap: "Passive façade strategies — infill distribution", credit: "© MVRDV", half: true },
+      { src: "assets/img/taxis-modular.jpg", cap: "Modular façade", credit: "© MVRDV", half: true },
+      { src: "assets/img/taxis-atrium.jpg", cap: "Atrium", credit: "© Reverso Studio" },
+    ],
+    links: [{ label: "Project at MVRDV", url: "https://www.mvrdv.com/projects/794/tour--taxis-towers" }],
+  },
+  {
+    slug: "holt-town",
+    code: "HLT25",
+    title: "Holt Town — Digital Town",
+    subtitle: "Digital strategy and analysis toolkit",
+    category: "practice",
+    office: "MVRDV",
+    location: "Manchester, UK",
+    year: "2025",
+    type: "Neighbourhood Development Framework",
+    client: "Manchester City Council",
+    team: "Led by Studio Egret West",
+    tools: "Rhino, Grasshopper, Figma, Adobe Illustrator",
+    cover: "assets/img/holt-1.jpg",
+    summary:
+      "A framework for a new low-carbon neighbourhood in east Manchester, approved by Manchester City Council. Within a multidisciplinary team led by Studio Egret West, MVRDV NEXT developed the digital strategy — a shared data layer supporting planning, design, governance and community engagement — and proposed a digital twin of the neighbourhood.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "I worked throughout the process on the evaluation of design options, the production of framework material and the premise for the proposed digital twin.",
+          "This included a Grasshopper toolkit for urban and environmental analysis, the team's booklet and interface design, and the cover of the final booklet.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/holt-1.jpg", cap: "Digital platform — explore, analyse, manage, engage", credit: "© MVRDV" },
+      { src: "assets/img/holt-ui-data.jpg", cap: "Visualise data", credit: "© MVRDV", half: true },
+      { src: "assets/img/holt-ui-green.jpg", cap: "Visualise data — green infrastructure", credit: "© MVRDV", half: true },
+      { src: "assets/img/holt-ui-sun.jpg", cap: "Sun hours analysis", credit: "© MVRDV", half: true },
+      { src: "assets/img/holt-ui-geometry.jpg", cap: "Analyse geometry", credit: "© MVRDV", half: true },
+      { src: "assets/img/holt-dashboard.jpg", cap: "Urban dashboard", credit: "© MVRDV", half: true },
+      { src: "assets/img/holt-booklet.jpg", cap: "Framework booklet", credit: "© MVRDV", half: true },
+    ],
+    links: [{ label: "Project at MVRDV", url: "https://www.mvrdv.com/projects/1101/holt-town" }],
+  },
 ];
 
 const CV = {
