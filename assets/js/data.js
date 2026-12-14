@@ -517,6 +517,87 @@ const PROJECTS = [
     ],
     links: [{ label: "Project film", url: "https://youtu.be/KLEn2-WqCPQ" }],
   },
+  {
+    slug: "monotone",
+    code: "MNT20",
+    title: "Monotone",
+    subtitle: "Pattern, rhythm and simplification",
+    category: "academic",
+    office: "Warsaw University of Technology",
+    location: "—",
+    year: "2020",
+    type: "Study · physical models",
+    tools: "Adobe Illustrator, Photoshop",
+    cover: "assets/img/monotone-1.jpg",
+    summary:
+      "A study of monotony through Girih geometry: patterns drawn on a grid of circles were ordered, varied and simplified, then brought together in a string-and-nail model that synthesises all the patterns studied.",
+    sections: [],
+    images: [
+      { src: "assets/img/monotone-1.jpg", cap: "Physical model — a synthesis of all the patterns studied" },
+      { src: "assets/img/monotone-2.jpg", cap: "Girih — ordering · variation · simplification" },
+      { src: "assets/img/monotone-3.jpg", cap: "Abstraction — contouring · stippling · merging" },
+    ],
+  },
+  {
+    slug: "lightwoven",
+    code: "LWV19",
+    title: "Lightwoven",
+    subtitle: "BSc thesis — low-energy office building",
+    category: "academic",
+    office: "Poznan University of Technology",
+    location: "Poland",
+    year: "2019",
+    type: "Office · 1,600 m²",
+    tools: "Archicad, Rhino, Grasshopper",
+    cover: "assets/img/lightwoven-cover.jpg",
+    summary:
+      "A low-energy office building shaped by climate analysis: rotated oval floors follow the sun's path, and a thermobimetal 'fish-skin' curtain wall responds to temperature, mediating light and heat.",
+    sections: [
+      {
+        h: "Approach",
+        p: [
+          "The form was optimised for solar exposure and wind; simulations of shading, solar glare and circadian impact informed the façade system.",
+          "A later study (2021) revisited the building to optimise orientation, window placement and solar and electric glare for the circadian rhythm of its users.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/lightwoven-poster-1.jpg", cap: "Poster — analysis", third: true },
+      { src: "assets/img/lightwoven-poster-2.jpg", cap: "Poster — plans", third: true },
+      { src: "assets/img/lightwoven-poster-3.jpg", cap: "Poster — sections and elevations", third: true },
+      { src: "assets/img/lightwoven-circadian.jpg", cap: "Circadian rhythm — optimisation study, 2021" },
+    ],
+  },
+  {
+    slug: "haven",
+    code: "HVN18",
+    title: "Haven",
+    subtitle: "Accessible housing in a park",
+    category: "academic",
+    office: "Istanbul Technical University",
+    location: "Istanbul, Türkiye",
+    year: "2018",
+    type: "Housing · 600 m²",
+    tools: "Archicad",
+    cover: "assets/img/haven-2.jpg",
+    summary:
+      "Six homes set into a steep memorial park overlooking the sea and the city skyline, each adapted to a resident with a different disability: blindness, partial sight, deafness, speech impairment, wheelchair use and autism. The park itself becomes a horticultural-therapy garden.",
+    sections: [
+      {
+        h: "Approach",
+        p: [
+          "Originally titled Space without Barriers. The building follows the lines of the topography, so no floor is visible from ground level. Each two-storey flat has its own lift, and corridors link the homes to a shared social space beneath them.",
+          "The park is divided into five garden beds — visual, auditory, tactile, aromatic and gustatory — each supporting different activities, turning a place people only pass through into one where they stay.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/haven-1.jpg", cap: "Hillside" },
+      { src: "assets/img/haven-board.jpg", cap: "Concept board — site plan, sections and programme", pad: true },
+      { src: "assets/img/haven-site.jpg", cap: "Site plan and sections", pad: true },
+      { src: "assets/img/haven-2.jpg", cap: "Dwellings" },
+    ],
+  },
 ];
 
 const CV = {
