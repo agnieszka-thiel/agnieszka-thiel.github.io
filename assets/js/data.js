@@ -624,7 +624,8 @@ const CV = {
   ],
   education: [
     { years: "2019 – 2021", title: "MSc Architecture — Warsaw University of Technology", text: "Summa cum laude. Architecture for Society of Knowledge: digital technologies in architecture and urban design." },
-    { years: "2015 – 2019", title: "BSc Architecture — Poznan University of Technology", text: "Rector's Scholarship. Erasmus+ semester at Istanbul Technical University." },
+    { years: "2015 – 2019", title: "BSc Architecture — Poznan University of Technology", text: "Rector's Scholarship." },
+    { years: "2017 – 2018", title: "Architecture — Istanbul Technical University", text: "Full academic year on an Erasmus+ exchange, as part of the BSc." },
     { years: "2023 – 2025", title: "Data Science & AI — Turing College", text: "15-month, part-time, project-based programme completed alongside full-time work: Python, SQL and statistics, exploratory analysis, machine learning and deep learning (computer vision, NLP), with models deployed as APIs. Projects reviewed by practising data scientists." },
     { years: "2023", title: "CFGdegree, Full-Stack — Code First Girls", text: "16-week, part-time full-stack software engineering programme: JavaScript, React, Node.js and Express, SQL databases, Python, testing and version control. Team project: ReadSwap, a full-stack React and Node.js web app with authentication and automated tests." },
     { years: "2023", title: "DigitalFUTURES — Beyond Static", text: "Machine learning for adaptive geometries in expandable structures." },
