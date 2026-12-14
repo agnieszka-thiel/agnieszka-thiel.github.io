@@ -481,6 +481,42 @@ const PROJECTS = [
       { src: "assets/img/refuge-panel-3.jpg", cap: "Poster — installations" },
     ],
   },
+  {
+    slug: "cocoon",
+    code: "CCN21",
+    title: "Cocoon",
+    subtitle: "Robotic deployable workspace",
+    category: "academic",
+    office: "Warsaw University of Technology",
+    location: "Warsaw, Poland",
+    year: "2021",
+    type: "Prototype · 2 m²",
+    team: "With A. Dudkiewicz, P. Przekop, E. Geyik — ROBOstudio",
+    tools: "Rhino, Grasshopper, Arduino, Fritzing, Lumion",
+    cover: "assets/img/cocoon-1.jpg",
+    summary:
+      "A detachable capsule giving parents a private workspace at home during the pandemic, extending from the façade on linear actuators.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "I developed the parametric model for animation and visualisation, researched and designed the extension mechanism, designed the circuits for both the Arduino prototype and the full-scale capsule, and produced the project video and technical board.",
+          "At full scale, four optical linear actuators — wired through a synchronous control box to a 12 V supply and a four-channel remote — push telescopic beams carrying a segmented pop-out floor, while two upper actuators tension metal strings linking sliding hooks to the membrane: a double layer of waterproof 70D and 40D nylon with welded seams. The desktop prototype, built by a teammate, was driven by an Arduino Uno with a stepper and a servo.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/cocoon-1.jpg", cap: "Cocoon in context" },
+      { src: "assets/img/cocoon-2.jpg", cap: "Extended modules", half: true },
+      { src: "assets/img/cocoon-5.jpg", cap: "Street elevation", half: true },
+      { src: "assets/img/cocoon-4.jpg", cap: "Modules on a housing block" },
+      { src: "assets/img/cocoon-3.jpg", cap: "Prototype" },
+      { src: "assets/img/cocoon-technical.jpg", cap: "Plan, sections and actuator wiring" },
+      { src: "assets/img/cocoon-sequence.jpg", cap: "Deployment sequence and details" },
+      { src: "assets/img/cocoon-prototype-kit.jpg", cap: "Prototype kit — Arduino Uno, keypad switches, breadboard, stepper, servo" },
+    ],
+    links: [{ label: "Project film", url: "https://youtu.be/KLEn2-WqCPQ" }],
+  },
 ];
 
 const CV = {
