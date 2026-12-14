@@ -416,6 +416,71 @@ const PROJECTS = [
       { src: "assets/img/school-siteplan.jpg", cap: "Site plan", credit: "© Atelier Starzak Strebicki" },
     ],
   },
+
+  /* ------------------------------------------------------------ Academic */
+  {
+    slug: "afterform",
+    code: "AFT21",
+    title: "Afterform",
+    subtitle: "MSc thesis — recovery of Amatrice",
+    category: "academic",
+    office: "Warsaw University of Technology",
+    location: "Amatrice, Italy",
+    year: "2021",
+    type: "Urban and architectural recovery · 182 ha",
+    tools: "Rhino, Grasshopper, CityEngine (CGA), ArcGIS, Revit",
+    cover: "assets/img/afterform-1.jpg",
+    summary:
+      "An urban and architectural recovery strategy for Amatrice, destroyed by the 2016 earthquake. Rather than one-to-one reconstruction, the thesis distils and evolves the town's character through measurable, resilient interventions. Graduated summa cum laude.",
+    sections: [
+      {
+        h: "Method",
+        p: [
+          "A framework of thirteen design steps across preliminary, urban and architectural phases, each tied to three principles: resilience, authenticity and urban performance. Scenarios were tested in Rhino and Grasshopper, treating these as interdependent variables.",
+          "Shape grammar decoded the local architectural language, and the new fabric was encoded procedurally in CGA within CityEngine. Structurally, traditional limestone, sandstone and timber construction is retained and reinforced with tie rods, chains and composite strengthening.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/afterform-1.jpg", cap: "Amatrice" },
+      { src: "assets/img/afterform-circles.jpg", cap: "Design principles · framework · evaluation", pad: true },
+      { src: "assets/img/afterform-network.jpg", cap: "Street network — comparison and optimisation", pad: true },
+    ],
+  },
+  {
+    slug: "refuge",
+    code: "RFG21",
+    title: "Refuge",
+    subtitle: "Underwater post-earthquake shelter",
+    category: "academic",
+    office: "Warsaw University of Technology",
+    location: "Istanbul, Türkiye",
+    year: "2021",
+    type: "Speculative shelter · 3,600 m²",
+    tools: "Rhino, Grasshopper, Maya, Lumion",
+    cover: "assets/img/refuge-1.jpg",
+    coverPos: "30% 50%",
+    heroPos: "28% 50%",
+    summary:
+      "A modular emergency shelter deployed below water, where seismic forces are less destructive, for communities in a dense, high-risk part of Istanbul.",
+    sections: [
+      {
+        h: "Approach",
+        p: [
+          "Units are built on a 5 × 5 m foldable lattice delivered flat and unfolded on site, each housing up to six people. Coral-inspired geometry, recycled underwater plastics, hydroponics, desalination and tidal energy allow the community to stay self-sufficient.",
+        ],
+      },
+    ],
+    images: [
+      { src: "assets/img/refuge-1.jpg", cap: "Shelter" },
+      { src: "assets/img/refuge-net.jpg", cap: "Foldable lattice" },
+      { src: "assets/img/refuge-night.jpg", cap: "Units", half: true },
+      { src: "assets/img/refuge-4.jpg", cap: "Interior", half: true },
+      { src: "assets/img/refuge-panel-1.jpg", cap: "Poster — data overview and design formation" },
+      { src: "assets/img/refuge-panel-2.jpg", cap: "Poster — design brief, layering and floor arrangement" },
+      { src: "assets/img/refuge-panel-3.jpg", cap: "Poster — installations" },
+    ],
+  },
 ];
 
 const CV = {
