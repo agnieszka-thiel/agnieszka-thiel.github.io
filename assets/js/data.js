@@ -280,6 +280,36 @@ const PROJECTS = [
       { src: "assets/img/flow-2-blur.jpg", cap: "Interface — confidential", credit: "© MVRDV" },
     ],
   },
+  {
+    slug: "zha-tools",
+    zha: true,
+    code: "ZHA26",
+    title: "Environmental Tools",
+    subtitle: "Computational toolkits for environmental analysis",
+    category: "research",
+    office: "ZHA",
+    location: "London, UK",
+    year: "2026–",
+    type: "In-house R&D · tool development",
+    tools: "Grasshopper, C#, Python",
+    cover: "assets/img/zha-tools-abstract.jpg",
+    note: "Internal tools — described in general terms only for confidentiality. The cover graphic is an abstract illustration, not tool output.",
+    summary:
+      "Within the Environment & Sustainability team's R&D programme, I contribute to toolkits that are retained and reused across the practice, turning recurring analysis tasks into shared, repeatable workflows.",
+    sections: [
+      {
+        h: "Contribution",
+        p: [
+          "A network-routing analysis that scores how walkable a site is, measured against LEED and BREEAM criteria.",
+          "A tool supporting the analysis of terrain in early-stage site studies.",
+          "A searchable archive of the team's technical reports, so that past studies can inform new projects.",
+          "A view analysis measuring how much of chosen landmarks and landscape can be seen from building massing.",
+          "A seat-by-seat glare-risk assessment for spectators in semi-open stadiums, used to compare roof options early in design.",
+        ],
+      },
+    ],
+    images: [],
+  },
 ];
 
 const CV = {
