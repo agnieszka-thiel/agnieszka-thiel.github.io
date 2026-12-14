@@ -115,7 +115,7 @@
       <dl>
         <div><dt class="mono">Practice</dt>${exp.slice(0, 4).map((e) => `<dd>${esc(e.org)} <span class="grey">— ${esc(e.place)}, ${esc(e.years)}</span></dd>`).join("")}</div>
         ${exh.length ? `<div><dt class="mono">Exhibitions</dt>${exh.map((e) => `<dd>${esc(e.title)} <span class="grey">${esc(e.years)}</span></dd>`).join("")}</div>` : ""}
-        <div><dt class="mono">Education</dt>${CV.education.slice(0, 3).map((e) => `<dd>${esc(e.title)}</dd>`).join("")}</div>
+        <div><dt class="mono">Education</dt>${CV.education.slice(0, 4).map((e) => `<dd>${esc(e.title)}</dd>`).join("")}</div>
         <div><dt class="mono">Tools</dt><dd>${CV.skills.slice(0, 3).map((s) => esc(s[1])).join(", ")}</dd></div>
         <div><a class="btn mono" href="cv.html">Full CV</a></div>
       </dl>`;
